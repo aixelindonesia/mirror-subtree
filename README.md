@@ -1,7 +1,7 @@
 <!-- readme:product -->
-# mirror-subtree
+# Aixel Mirror Subtree
 
-A composite GitHub Action that force-pushes one subdirectory of the current repository to a mirror repository using an SSH deploy key.
+The `mirror-subtree` repository is a composite GitHub Action that force-pushes one subdirectory of the current repository to a mirror repository using an SSH deploy key.
 It extracts the subdirectory with `git subtree split`, so the prefix becomes the mirror's root; its sibling [`mirror-repo`](https://github.com/aixelindonesia/mirror-repo) mirrors a whole repository.
 
 <!-- readme:contents -->
